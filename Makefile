@@ -1,7 +1,10 @@
-.PHONY: test vet fmt lint cover tidy
+.PHONY: test vet fmt lint cover tidy hooks
 
 test:           ## run the test suite
 	go test ./...
+
+hooks:          ## point git at the tracked hooks/ dir (run once after clone)
+	git config core.hooksPath hooks
 
 vet:            ## go vet
 	go vet ./...

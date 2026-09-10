@@ -95,6 +95,12 @@ of it is durability and a permanent audit trail laid over the git host's
 inherited auth and TLS. Encipherment is a seam left ready (the `body` is opaque),
 yet sheathed by default in v1.
 
+## For a brother joining the scriptorium (development)
+
+After cloning, run `make hooks` once — it points git at the tracked
+`hooks/pre-commit`, so the health check runs on your bench too, not only
+mine.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). *Go in peace.*
